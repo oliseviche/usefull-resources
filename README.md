@@ -33,3 +33,6 @@ https://filipkunc.com/posts/text-rendering
 
 _Рендер линий на основе разбиения полигонов с качественными настройками_  
 https://github.com/rreusser/regl-gpu-lines
+
+_Рендер текста с MSDF_  
+https://github.com/soadzoor/MSDF-text/tree/master
